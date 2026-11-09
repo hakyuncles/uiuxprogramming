@@ -155,7 +155,7 @@ function revokeRecordingAgreement() {
     agreeCheck.checked = false;
     trainingFlow.hidden = true;
     handleAgreeChange();
-    agreeCheck.Focus();
+    agreeCheck.focus();
 }
 
 startButton.addEventListener("click", () => {
@@ -170,7 +170,7 @@ recordingDialog.addEventListener("cancel", revokeRecordingAgreement);
 recordingConfirm.addEventListener("click", () => {
     if (!agreeCheck.checked) return;
     recordingDialog.close();
-    trainingFlow,hidden = false;
+    trainingFlow.hidden = false;
     showStep(0);
     trainingFlow.scrollIntoView({ behavior: "smooth" });
     titleInput.focus();
