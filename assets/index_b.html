@@ -32,9 +32,9 @@
 
       <nav id="main-nav" class="main-nav" aria-label="주요 메뉴">
         <ul>
-          <li><a href="#about">이용 방법</a></li>
-          <li><a href="#planner">계획 만들기</a></li>
-          <li><a href="#archive">내 계획</a></li>
+            <li><a href="#about">이용 방법</a></li>
+            <li><a href="#planner">계획 만들기</a></li>
+            <li><a href="#archive">내 계획</a></li>
         </ul>
       </nav>
       <button id="theme-button" class="theme-button" type="button" aria-pressed="false">다크 모드</button>
@@ -81,6 +81,15 @@
           <li class="progress-item"><span>2</span> 훈련 조건</li>
           <li class="progress-item"><span>3</span> 내용 확인</li>
         </ol>
+
+        <div class="draft-notice">
+          <p id="draft-status" role="status" aria-live="polite"></p>
+          <button id="draft-discard" class="button button-secondary"
+            type="button" hidden> 
+            처음부터 입력하기
+          </button> 
+        </div>"
+
         <form id="plan-form" novalidate>
           <div class="flow-step" data-step="1">
             <p class="step-kicker">STEP 01 / 발표 정보</p>
@@ -92,7 +101,7 @@
               required placeholder="예: 다음 주 프로젝트 발표" 
               aria-describedby="title-help title-count title-error">
               <div class="field-meta">
-                  <p id="title-help" class="field-help">2자 이상 60자이내로 입력해 주세요.</p>
+                  <p id="title-help" class="field-help">2자 이상 60자 이하로 입력해 주세요.</p>
                   <p id="title-count" class="field-count">0 /60자</p>
               </div>    
               <p id="title-error" class="field-error" role="alert"></p>   
